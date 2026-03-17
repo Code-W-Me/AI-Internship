@@ -1,0 +1,50 @@
+1. What is the difference between a list and a tuple in Python?
+2. What is the purpose of a dictionary in Python?
+3. What is the difference between a set and a list?
+4. What is variable naming convention in Python?
+5. What is the syntax for a for loop in Python?
+6. What is the syntax for a while loop in Python?
+7. What is a conditional statement?
+8. Can dictionary keys be of any data type?
+9. What is the difference between '==' and 'is' in Python?
+10. Why are sets useful?
+11. What happens if you use a mutable object as a dictionary key?
+12. What is an infinite loop?
+13. What is the scope of a variable defined inside a loop?
+14. What is nesting in conditional statements?
+15. Can lists contain elements of different data types?
+16. Create a variable called name and assign your name to it.
+17. Create a list of five numbers.
+18. Create a tuple of three colors.
+19. Create a set with duplicate numbers and print it.
+20. Create a dictionary with keys 'name', 'age' and 'city'.
+21. Check if the number 10 is greater than 5 using if statement.
+22. Write a for loop to print numbers from 1 to 5.
+23. Write a while loop to print numbers from 1 to 3.
+24. Add an element to a list.
+25. Change the second element of a list.
+26. Access the first element of a tuple.
+27. Remove an element from a set.
+28. Get the value of 'age' from a dictionary.
+29. Use if-else to check if a number is positive.
+30. Write a for loop to print even numbers from 1 to 10.
+31. Use a while loop to print characters of a string.
+32. Create a list of squares from 1 to 5.
+33. Write a program to count elements in a list.
+34. Check if 'apple' is in a list.
+35. Iterate through a dictionary and print keys.
+36. Sort a list in ascending order.
+37. Get unique elements from a list using set.
+38. Merge two lists.
+39. Check if a number is even using if.
+40. Create a dictionary and update the value of a key.
+41. Write a program to reverse a list.
+42. Use a for loop to print each character in a string.
+43. Write a while loop that runs until a variable equals 5.
+44. Check if a set contains a value.
+45. Write a program to remove duplicates from a list.
+46. Loop through both keys and values of a dictionary.
+47. Check if a dictionary is empty.
+48. Write a program using nested if to check if a number is positive and even.
+49. Add a new key to a dictionary.
+50. Convert a list to a tuple.
